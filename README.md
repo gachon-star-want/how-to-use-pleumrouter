@@ -2,19 +2,21 @@
 
 # How to use PleumRouter
 
-**One API key for 200+ AI models — OpenAI-compatible, billed in KRW.**
+**One API key for 480+ AI models — OpenAI-compatible, billed in KRW.**
 
 [Website](https://pleum.ai) · [Docs](https://pleum.ai/docs) · [Models](https://pleum.ai/models) · [Playground](https://pleum.ai/playground)
 
 [![npm](https://img.shields.io/npm/v/pleumrouter?label=pleum%20CLI)](https://www.npmjs.com/package/pleumrouter)
-[![models](https://img.shields.io/badge/models-210%2B-8A2BE2)](https://pleum.ai/models)
-[![providers](https://img.shields.io/badge/providers-18-blue)](https://pleum.ai/models)
+[![models](https://img.shields.io/badge/models-480%2B-8A2BE2)](https://pleum.ai/models)
+[![providers](https://img.shields.io/badge/providers-65-blue)](https://pleum.ai/models)
 
 English · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
 
 </div>
 
-PleumRouter is an AI gateway: one key (`plm_…`), one base URL, 210+ models from 18 providers — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE and more. It speaks **OpenAI Chat Completions**, **Anthropic Messages**, and **OpenAI Responses**, so almost every coding agent, IDE plugin, and SDK connects with a one-line config change. Text, embeddings, image, speech and video all run through the same key.
+PleumRouter is an AI gateway built for the Korean market: one key (`plm_…`), one base URL, 480+ models from 65 providers — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE and more. It speaks **OpenAI Chat Completions**, **Anthropic Messages**, and **OpenAI Responses**, so almost every coding agent, IDE plugin, and SDK connects with a one-line config change. Text, embeddings, image, speech and video all run through the same key.
+
+**Why PleumRouter?** Instead of juggling foreign credit cards and USD invoices per provider, you top up **KRW credit once** and every model — OpenAI, Anthropic, Google and 62 others — draws from the same balance, with Korean tax invoices (세금계산서) available. Sign up and you get **₩1,000 free credit**; your first top-up unlocks a **₩5,000 bonus**. Korean PIPA compliance is built in.
 
 This repo collects **verified integration recipes**. Every snippet below is tested against the live gateway.
 
@@ -60,7 +62,7 @@ The official CLI launches your favorite agent already wired to PleumRouter. No c
 npm install -g pleumrouter        # or: curl -fsSL https://router.pleum.ai/install | sh
 
 pleum login                       # browser login, key auto-issued & saved
-pleum launch claude --model claude-sonnet-4
+pleum launch claude --model claude-sonnet-4-6
 pleum launch codex  --model gpt-4.1
 pleum run gpt-4.1                 # terminal chat REPL
 pleum models                      # list all models with pricing
@@ -329,7 +331,7 @@ Most agents not listed here work the same way — set the OpenAI-compatible base
 
 Via Anthropic-compatible `/v1/messages`: **claude-code-router** also connects with `ANTHROPIC_BASE_URL`.
 
-**Model IDs**: find them at `GET /v1/models` or on the [models page](https://pleum.ai/models). Cline, Continue, OpenCode and others fetch the list automatically. OpenRouter-format IDs (`openai/gpt-5.5`) are converted automatically.
+**Model IDs**: find them at `GET /v1/models` or on the [models page](https://pleum.ai/models). Cline, Continue, OpenCode and others fetch the list automatically. OpenRouter-format IDs (`openai/gpt-4.1`) are converted automatically.
 
 **LiteLLM proxy** (Aider, OpenHands, Open Interpreter, SWE-agent and gptme are LiteLLM-based and connect directly — but if you keep a LiteLLM proxy):
 

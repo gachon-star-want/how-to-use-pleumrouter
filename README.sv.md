@@ -1,26 +1,28 @@
 <div align="center">
 
-# Så använder du PleumRouter
+# How to use PleumRouter
 
-**En API-nyckel för 200+ AI-modeller — OpenAI-kompatibel, fakturerad i KRW.**
+**En API-nyckel för 480+ AI-modeller — OpenAI-kompatibel, fakturerad i KRW.**
 
 [Webbplats](https://pleum.ai) · [Dokumentation](https://pleum.ai/docs) · [Modeller](https://pleum.ai/models) · [Playground](https://pleum.ai/playground)
 
 [![npm](https://img.shields.io/npm/v/pleumrouter?label=pleum%20CLI)](https://www.npmjs.com/package/pleumrouter)
-[![models](https://img.shields.io/badge/models-210%2B-8A2BE2)](https://pleum.ai/models)
-[![providers](https://img.shields.io/badge/providers-18-blue)](https://pleum.ai/models)
+[![models](https://img.shields.io/badge/models-480%2B-8A2BE2)](https://pleum.ai/models)
+[![providers](https://img.shields.io/badge/providers-65-blue)](https://pleum.ai/models)
 
-[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · Svenska · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
+English · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
 
 </div>
 
-PleumRouter är en AI-gateway: en nyckel (`plm_…`), en bas-URL, 210+ modeller från 18 leverantörer — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE med flera. Den talar **OpenAI Chat Completions**, **Anthropic Messages** och **OpenAI Responses**, så nästan varje kodningsagent, IDE-plugin och SDK ansluter med en enda konfigurationsändring. Text, embeddingar, bild, tal och video körs alla genom samma nyckel.
+PleumRouter är en AI-gateway byggd för den koreanska marknaden: en nyckel (`plm_…`), en bas-URL, 480+ modeller från 65 leverantörer — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE och fler. Den talar **OpenAI Chat Completions**, **Anthropic Messages** och **OpenAI Responses**, så nästan varje kodningsagent, IDE-plugin och SDK ansluter med en enrads konfigurationsändring. Text, embeddings, bild, tal och video körs alla genom samma nyckel.
 
-Det här repot samlar **verifierade integrationsrecept**. Varje kodsnutt nedan är testad mot den skarpa gatewayen.
+**Varför PleumRouter?** Istället för att jonglera utländska kreditkort och USD-fakturor per leverantör fyller du på **KRW-kredit en gång** och varje modell — OpenAI, Anthropic, Google och 62 andra — drar från samma saldo, med koreanska skattesedlar (세금계산서, koreanskt skatteintyg) tillgängliga. När du registrerar dig får du **₩1,000 i gratis kredit**; din första påfyllning låser upp en **₩5,000-bonus**. Koreansk PIPA-efterlevnad (sydkoreansk integritetslag) är inbyggd.
+
+Det här repo samlar **verifierade integrationsrecept**. Varje kodavsnitt nedan är testat mot den live gateway.
 
 ## Kom igång
 
-1. [Skapa konto](https://pleum.ai/signup) → Dashboard → **API Keys** → utfärda en nyckel (börjar med `plm_`).
+1. [Registrera dig](https://pleum.ai/signup) → Dashboard → **API Keys** → utfärda en nyckel (börjar med `plm_`).
 2. Peka ditt verktyg mot bas-URL:en:
 
 ```bash
@@ -37,64 +39,64 @@ curl https://router.pleum.ai/v1/models \
   -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx"
 ```
 
-Du får ₩1 000 i gratis kredit vid registrering och en bonus på ₩5 000 vid din första påfyllning.
+Du får ₩1,000 i gratis kredit vid registrering och en ₩5,000-bonus vid din första påfyllning.
 
 ## Integrationer
 
 | Kategori | Verktyg |
 |---|---|
-| [⚡ Enkommandolansering](#-pleum-cli--den-snabba-vägen) | `pleum`-CLI |
+| [⚡ Startare med ett kommando](#-pleum-cli--den-snabba-vägen) | `pleum` CLI |
 | [🤖 Terminalbaserade kodningsagenter](#-terminal--cli-agenter) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands |
-| [🖥 IDE-/GUI-agenter](#-ide--gui-agenter) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
-| [📦 SDK:er](#-sdker) | OpenAI SDK (Python/JS), Anthropic SDK |
-| [🎨 Multimodalt API](#-multimodalt--bild--ljud--video) | Bilder, TTS, STT, video, embeddingar |
-| [🔌 Allt annat](#-fler-agenter) | OpenRouter-liknande ID:n, LiteLLM-proxy, 15+ fler agenter |
+| [🖥 IDE / GUI-agenter](#-ide--gui-agenter) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
+| [📦 SDK:er](#-sdks) | OpenAI SDK (Python/JS), Anthropic SDK |
+| [🎨 Multimodalt API](#-multimodalt--bild--ljud--video) | Bilder, TTS, STT, Video, Embeddings |
+| [🔌 Allt annat](#-fler-agenter) | OpenRouter-format-ID:n, LiteLLM-proxy, 15+ fler agenter |
 
 ---
 
 ## ⚡ pleum CLI — den snabba vägen
 
-Det officiella CLI:t startar din favoritagent redan uppkopplad mot PleumRouter. Inga konfigurationsfiler rörs.
+Den officiella CLI:n startar din favoritagent redan kopplad till PleumRouter. Inga konfigurationsfiler rörda.
 
 ```bash
 npm install -g pleumrouter        # eller: curl -fsSL https://router.pleum.ai/install | sh
 
 pleum login                       # webbläsarinloggning, nyckel utfärdas & sparas automatiskt
-pleum launch claude --model claude-sonnet-4
+pleum launch claude --model claude-sonnet-4-6
 pleum launch codex  --model gpt-4.1
-pleum run gpt-4.1                 # chatt-REPL i terminalen
-pleum models                      # lista alla modeller med prissättning
+pleum run gpt-4.1                 # terminal-chatt-REPL
+pleum models                      # lista alla modeller med priser
 ```
 
-Stöds för autostart: `claude` · `aider` · `codex` · `goose` · `openhands` (plus konfigurationssnuttar för `opencode` · `crush`). Dina befintliga verktygskonfigurationer ändras aldrig.
+Stöd för auto-start: `claude` · `aider` · `codex` · `goose` · `openhands` (plus konfigurationsavsnitt för `opencode` · `crush`). Dina befintliga verktygskonfigurationer ändras aldrig.
 
 ---
 
-## 🤖 Terminal- / CLI-agenter
+## 🤖 Terminal / CLI-agenter
 
 ### Claude Code (Anthropic-kompatibel)
 
-Claude Code och Claude Agent SDK-verktyg ansluter via den Anthropic-kompatibla `/v1/messages`-slutpunkten.
+Claude Code och Claude Agent SDK-verktyg ansluter via den Anthropic-kompatibla `/v1/messages`-endpointen.
 
 ```bash
-# ANTHROPIC_BASE_URL är ROTEN (utan /v1) — CLI:t lägger själv till /v1/messages.
+# ANTHROPIC_BASE_URL är ROOT (utan /v1) — CLI lägger till /v1/messages själv.
 export ANTHROPIC_BASE_URL=https://router.pleum.ai
-# Det officiella CLI:t föredrar ANTHROPIC_API_KEY; sätt båda för säkerhets skull.
+# Den officiella CLI föredrar ANTHROPIC_API_KEY; sätt båda för att vara säker.
 export ANTHROPIC_API_KEY=plm_xxxxxxxxxxxxxxxx
 export ANTHROPIC_AUTH_TOKEN=plm_xxxxxxxxxxxxxxxx
 
 claude --model anthropic/gpt-4.1
 ```
 
-> ⚠️ Lägg **inte** till `/v1` i `ANTHROPIC_BASE_URL` — det blir `/v1/v1/messages` och misslyckas. Verktygsanrop och streaming fungerar helt och hållet, även när trafiken routas till OpenAI-kompatibla modeller.
+> ⚠️ Lägg **inte** `/v1` i `ANTHROPIC_BASE_URL` — det blir `/v1/v1/messages` och misslyckas. Verktygsanrop och streaming fungerar hela vägen, även när de dirigeras till OpenAI-kompatibla modeller.
 
 ### Codex CLI (Responses API)
 
-Codex ansluter via OpenAI Responses API (`/v1/responses`); Chat Completions-vägen togs bort från Codex i februari 2026.
+Codex ansluter via OpenAI Responses API (`/v1/responses`); Chat Completions-sökvägen togs bort från Codex i februari 2026.
 
 ```toml
 # ~/.codex/config.toml
-# model / model_provider är nycklar på dokumentrotens nivå (måste stå ovanför [table]).
+# model / model_provider är document-root-nycklar (måste ligga ovanför [table]).
 model = "gpt-4.1"
 model_provider = "pleum"
 
@@ -102,7 +104,7 @@ model_provider = "pleum"
 name = "PleumRouter"
 base_url = "https://router.pleum.ai/v1"   # Codex lägger till /responses → /v1/responses
 env_key = "PLEUM_API_KEY"
-wire_api = "responses"                      # Codex stöder endast Responses API
+wire_api = "responses"                      # Codex stöder bara Responses API
 ```
 
 ```bash
@@ -159,17 +161,17 @@ aider --model openai/gpt-4.1
 export OPENAI_API_BASE=https://router.pleum.ai/v1
 export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
-# Goose / OpenHands: sätt prefixet openai/ framför modell-id:t
+# Goose / OpenHands: prefixa modell-id med openai/
 #   model = openai/gpt-4.1
 ```
 
 ### Gemini CLI
 
-Gemini CLI från uppströms har svagt stöd för externa OpenAI-kompatibla slutpunkter; du kan behöva en OpenAI-kompatibel wrapper eller en fork.
+Uppströms Gemini CLI har svagt stöd för externa OpenAI-kompatibla endpoints; du kan behöva ett OpenAI-kompatibelt omslag eller en fork.
 
 ---
 
-## 🖥 IDE-/GUI-agenter
+## 🖥 IDE / GUI-agenter
 
 ### Cline · Roo Code · Kilo Code · Cursor
 
@@ -182,7 +184,7 @@ API Key        →  plm_xxxxxxxxxxxxxxxx
 Model ID       →  gpt-4.1
 ```
 
-> ⚠️ Använd alltid **OpenAI Compatible-platsen** — den dedikerade OpenRouter-posten är hårdkodad till openrouter.ai och kommer att misslyckas. **Cursor** kräver `/v1` i bas-URL:en och ett icke-tomt nyckelfält. **Kilo Code** har ett känt problem (#681) där den anpassade bas-URL:en inte skickas vidare till modellistningen — ange modell-id:t manuellt.
+> ⚠️ Använd alltid **OpenAI Compatible-sloten** — den dedikerade OpenRouter-posten är hårdkodad till openrouter.ai och kommer att misslyckas. **Cursor** kräver `/v1` i bas-URL:en och ett icke-tomt nyckelfält. **Kilo Code** har ett känt problem (#681) där den anpassade bas-URL:en inte skickas till modellistan — ange modell-ID manuellt.
 
 ### Continue.dev
 
@@ -216,7 +218,7 @@ Med `model: AUTODETECT` hämtar Continue modellistan automatiskt.
 }
 ```
 
-Fältnamnen kan variera beroende på Zed-version — kontrollera Zeds dokumentation.
+Fältnamn kan variera mellan Zed-versioner — kolla Zeds dokumentation.
 
 ---
 
@@ -262,7 +264,7 @@ console.log(resp.choices[0].message.content);
 import anthropic
 
 client = anthropic.Anthropic(
-    base_url="https://router.pleum.ai",   # rot, utan /v1 — SDK:t lägger till /v1/messages
+    base_url="https://router.pleum.ai",   # root, utan /v1 — SDK lägger till /v1/messages
     api_key="plm_xxxxxxxxxxxxxxxx",
 )
 
@@ -278,7 +280,7 @@ print(msg.content)
 
 ## 🎨 Multimodalt — bild · ljud · video
 
-Alla modaliteter är OpenAI-kompatibla HTTP-slutpunkter på samma nyckel. Välj en modell som stöder modaliteten från [`GET /v1/models`](https://pleum.ai/models).
+Alla modaliteter är OpenAI-kompatibla HTTP-endpoints på samma nyckel. Välj en modell som stöder modaliteten från [`GET /v1/models`](https://pleum.ai/models).
 
 ```bash
 # Bildgenerering
@@ -287,7 +289,7 @@ curl https://router.pleum.ai/v1/images/generations \
   -H "Content-Type: application/json" \
   -d '{ "model": "MODEL_ID", "prompt": "a red bicycle", "n": 1, "size": "1024x1024" }'
 
-# Text-till-tal (returnerar ljuddata; kostnad i X-Cost-Krw-headern)
+# Text-till-tal (returnerar ljudbyte; kostnad i X-Cost-Krw-headern)
 curl https://router.pleum.ai/v1/audio/speech \
   -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
   -H "Content-Type: application/json" \
@@ -298,7 +300,7 @@ curl https://router.pleum.ai/v1/audio/transcriptions \
   -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
   -F model=MODEL_ID -F file=@audio.mp3
 
-# Videogenerering är asynkron: POST returnerar ett job_id, polla sedan GET /v1/jobs/{job_id}
+# Videogenerering är asynkront: POST returnerar ett job_id, sedan pollar GET /v1/jobs/{job_id}
 curl https://router.pleum.ai/v1/video/generations \
   -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
   -H "Content-Type: application/json" \
@@ -307,7 +309,7 @@ curl https://router.pleum.ai/v1/video/generations \
 
 ### API-yta
 
-| Slutpunkt | Protokoll |
+| Endpoint | Protokoll |
 |---|---|
 | `POST /v1/chat/completions` | OpenAI Chat Completions (streaming, verktyg, vision) |
 | `POST /v1/messages` | Anthropic Messages (Claude Code, Agent SDK) |
@@ -316,22 +318,22 @@ curl https://router.pleum.ai/v1/video/generations \
 | `POST /v1/images/generations` | Bildgenerering |
 | `POST /v1/audio/speech` · `POST /v1/audio/transcriptions` | TTS · STT |
 | `POST /v1/video/generations` → `GET /v1/jobs/{id}` | Asynkron video |
-| `GET /v1/models` | Modellkatalog (offentlig) |
+| `GET /v1/models` | Modellkatalog (publik) |
 | `GET /v1/credits` | Saldo |
 
 ---
 
 ## 🔌 Fler agenter
 
-De flesta agenter som inte listas här fungerar på samma sätt — sätt den OpenAI-kompatibla bas-URL:en:
+De flesta agenter som inte listas här fungerar på samma sätt — ange den OpenAI-kompatibla bas-URL:en:
 
 **OpenHands · Open Interpreter · SWE-agent · Qwen Code · MetaGPT · GPT-Pilot · ChatDev · Tabby (chat) · Dyad · Plandex · bolt.diy · Forge · Kimi CLI · gptme · Letta** och fler.
 
-Via den Anthropic-kompatibla `/v1/messages`: **claude-code-router** ansluter också med `ANTHROPIC_BASE_URL`.
+Via Anthropic-kompatibla `/v1/messages`: **claude-code-router** ansluter också med `ANTHROPIC_BASE_URL`.
 
-**Modell-ID:n**: hitta dem via `GET /v1/models` eller på [modellsidan](https://pleum.ai/models). Cline, Continue, OpenCode och andra hämtar listan automatiskt. ID:n i OpenRouter-format (`openai/gpt-5.5`) konverteras automatiskt.
+**Modell-ID:n**: hitta dem på `GET /v1/models` eller på [modellsidan](https://pleum.ai/models). Cline, Continue, OpenCode med flera hämtar listan automatiskt. OpenRouter-format-ID:n (`openai/gpt-4.1`) konverteras automatiskt.
 
-**LiteLLM-proxy** (Aider, OpenHands, Open Interpreter, SWE-agent och gptme är LiteLLM-baserade och ansluter direkt — men om du kör en LiteLLM-proxy):
+**LiteLLM-proxy** (Aider, OpenHands, Open Interpreter, SWE-agent och gptme är LiteLLM-baserade och ansluter direkt — men om du behåller en LiteLLM-proxy):
 
 ```yaml
 # litellm config.yaml
@@ -347,7 +349,7 @@ model_list:
 
 ## Bidra
 
-Har du fått PleumRouter att fungera med ett verktyg som inte listas här? PR:ar välkomnas — lägg till ett avsnitt med en **testad** konfigurationssnutt (bas-URL, nyckel-env, modell-ID-format och eventuella fallgropar).
+Har du fått PleumRouter att fungera med ett verktyg som inte listas här? Välkomna PR — lägg till ett avsnitt med ett **testat** konfigurationsavsnitt (bas-URL, nyckel-miljövariabel, modell-ID-format och eventuella gotchas).
 
 ## Licens
 
