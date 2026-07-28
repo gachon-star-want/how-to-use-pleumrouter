@@ -1,27 +1,29 @@
 <div align="center">
 
-# PleumRouter አጠቃቀም
+# PleumRouterን እንዴት መጠቀም እንደሚቻል
 
-**ከ200+ በላይ የAI ሞዴሎች ለአንድ API ቁልፍ — ከOpenAI ጋር ተኳሃኝ፣ በKRW ተመንዘሮ ይከፈላል።**
+**480+ AI ሞዴሎች ለመጠቀም አንድ API ቁልፍ — ከOpenAI ጋር ተኳኋኝ፣ በKRW ይከፈላል።**
 
 [ድረ-ገጽ](https://pleum.ai) · [ሰነዶች](https://pleum.ai/docs) · [ሞዴሎች](https://pleum.ai/models) · [Playground](https://pleum.ai/playground)
 
 [![npm](https://img.shields.io/npm/v/pleumrouter?label=pleum%20CLI)](https://www.npmjs.com/package/pleumrouter)
-[![models](https://img.shields.io/badge/models-210%2B-8A2BE2)](https://pleum.ai/models)
-[![providers](https://img.shields.io/badge/providers-18-blue)](https://pleum.ai/models)
+[![models](https://img.shields.io/badge/models-480%2B-8A2BE2)](https://pleum.ai/models)
+[![providers](https://img.shields.io/badge/providers-65-blue)](https://pleum.ai/models)
 
-[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · አማርኛ · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
+English · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁体中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
 
 </div>
 
-PleumRouter የAI መግቢያ በር (gateway) ነው፦ አንድ ቁልፍ (`plm_…`)፣ አንድ base URL፣ ከ18 አቅራቢዎች የተገኙ 210+ ሞዴሎች — GPT፣ Claude፣ Gemini፣ DeepSeek፣ Qwen፣ EXAONE እና ሌሎችም። **OpenAI Chat Completions**፣ **Anthropic Messages**፣ እና **OpenAI Responses**ን ይናገራል፣ ስለዚህ ማለት ይቻላል እያንዳንዱ የኮዲንግ ወኪል (coding agent)፣ የIDE ተጨማሪ (plugin)፣ እና SDK በአንድ መስመር ውቅር (config) ለውጥ ብቻ ይገናኛል። ጽሑፍ፣ embeddings፣ ምስል፣ ድምፅ እና ቪዲዮ ሁሉም በተመሳሳይ ቁልፍ ውስጥ ያልፋሉ።
+PleumRouter ለኮሪያ ገበያ የተሰራ AI መውጫ መንገድ (gateway) ነው፦ አንድ ቁልፍ (`plm_…`)፣ አንድ መሠረት URL፣ ከ65 አቅራቢዎች 480+ ሞዴሎች — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE እና ሌሎች። ይህ **OpenAI Chat Completions**፣ **Anthropic Messages** እና **OpenAI Responses** ይናገራል፣ ስለዚህ ልማት ወኪሎች፣ IDE ተሰኪዎች እና SDKዎች ባክኤንፊግ አንድ መስመር ቀይሮ ይገናኛሉ። ጽሑፍ፣ embeddings፣ ምስል፣ ንግግር እና ቪዲዮ ሁሉ በዚያው ቁልፍ ይሰራሉ።
 
-ይህ repo **የተረጋገጡ የውህደት (integration) የምግብ አዘገጃጀቶችን** ይሰበስባል። ከታች ያለው እያንዳንዱ ኮድ ቁራጭ በቀጥታ (live) gateway ላይ ተፈትኗል።
+**ለምን PleumRouter?** በእያንዳንዱ አቅራቢ የውጭ ክሬዲት ካርድና የUSD ሂሳብ ለማስተዳደር ከመቸገር ይልቅ አንድ ጊዜ **KRW ክሬዲት ይሙሉ** እንጂ እያንዳንዱ ሞዴል — OpenAI, Anthropic, Google እና 62 ሌሎች — ከተመሳሳዩ ቀሪ ሂሳብ ይወስዳል፣ የኮሪያ ግብር ሂሳብ (세금계산서) ይገኛል። ሲመዘገቡ **₩1,000 ነፃ ክሬዲት** ያገኛሉ፤ የመጀመሪያ ሽግግርዎ **₩5,000 ሽልማት** ይከፍታል። የPIPA (የኮሪያ የግል መብት ሕግ) አገልግሎት ተካቷል።
 
-## መጀመሪያ ደረጃዎች
+ይህ ማከማቻ **የተረጋገጡ የመገናኛ ወይም አንድምታ መንገዶችን** ይሰበስባል። ከታች ያለው እያንዳንዱ ቅንጥብ በቀጥታ በgateway ላይ ተሞክሯል።
+
+## ማስጀመር
 
 1. [ይመዝገቡ](https://pleum.ai/signup) → Dashboard → **API Keys** → ቁልፍ ያውጡ (በ`plm_` ይጀምራል)።
-2. መሣሪያዎ base URLን እንዲያመለክት ያድርጉ፦
+2. መሣሪያዎን ወደ መሠረት URL ያዞሩ፦
 
 ```bash
 export OPENAI_API_BASE=https://router.pleum.ai/v1
@@ -30,51 +32,51 @@ export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx
 ```
 
-3. የሙከራ ምርመራ (smoke test)፦
+3. የጭስ ሙከራ፦
 
 ```bash
 curl https://router.pleum.ai/v1/models \
   -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx"
 ```
 
-በምዝገባ ጊዜ ₩1,000 ነጻ ክሬዲት እና በመጀመሪያ ኃርጅ (top-up) ላይ ₩5,000 ጉርሻ ያገኛሉ።
+ሲመዘገቡ ₩1,000 ነፃ ክሬዲት እና በመጀመሪያ ሽግግርዎ ₩5,000 ሽልማት ያገኛሉ።
 
-## ውህደቶች (Integrations)
+## አንድምታዎች
 
 | ምድብ | መሣሪያዎች |
 |---|---|
-| [⚡ በአንድ-ትዕዛዝ ማስጀመሪያ](#-pleum-cli--ፈጣኑ-መንገድ) | `pleum` CLI |
-| [🤖 የተርሚናል ኮዲንግ ወኪሎች](#-ተርሚናል--cli-ወኪሎች) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands |
-| [🖥 IDE / GUI ወኪሎች](#-ide--gui-ወኪሎች) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
+| [⚡ አንድ-ትዕዛዝ አስነሺ](#-pleum-cli--the-fast-path) | `pleum` CLI |
+| [🤖 የተርሚናል ኮዲንግ ወኪሎች](#-terminal--cli-agents) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands |
+| [🖥 IDE / GUI ወኪሎች](#-ide--gui-agents) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
 | [📦 SDKs](#-sdks) | OpenAI SDK (Python/JS), Anthropic SDK |
-| [🎨 Multimodal API](#-multimodal--ምስል--ድምፅ--ቪዲዮ) | Images, TTS, STT, Video, Embeddings |
-| [🔌 ሌላ ማንኛውም ነገር](#-ተጨማሪ-ወኪሎች) | OpenRouter-style IDs, LiteLLM proxy, 15+ more agents |
+| [🎨 Multimodal API](#-multimodal--image--audio--video) | Images, TTS, STT, Video, Embeddings |
+| [🔌 ሌሎች ሁሉ](#-more-agents) | OpenRouter-style IDs, LiteLLM proxy, 15+ ተጨማሪ ወኪሎች |
 
 ---
 
-## ⚡ pleum CLI — ፈጣኑ መንገድ
+## ⚡ pleum CLI — the fast path
 
-ኦፊሴላዊው CLI የሚወዱትን ወኪል ወዲያውኑ ከPleumRouter ጋር ተያይዞ ያስጀምረዋል። ምንም የውቅር (config) ፋይል አይነካም።
+ይፋዊ CLI ለPleumRouter አስቀድሞ የተገናኘ የሚወዷትን ወኪል ያስጀምራል። ምንም config ፋይል አይነካም።
 
 ```bash
 npm install -g pleumrouter        # or: curl -fsSL https://router.pleum.ai/install | sh
 
 pleum login                       # browser login, key auto-issued & saved
-pleum launch claude --model claude-sonnet-4
+pleum launch claude --model claude-sonnet-4-6
 pleum launch codex  --model gpt-4.1
 pleum run gpt-4.1                 # terminal chat REPL
 pleum models                      # list all models with pricing
 ```
 
-በራስ-ማስጀመሪያ (auto-launch) የሚደገፉት፦ `claude` · `aider` · `codex` · `goose` · `openhands` (ከዚህ በተጨማሪ ለ`opencode` · `crush` የውቅር (config) ቁርጥራጮች ይገኛሉ)። ነባር የመሣሪያ ውቅሮችዎ (configs) በፍጹም አይለወጡም።
+ለራስ-ሰር ማስጀመር የሚደገፉ፦ `claude` · `aider` · `codex` · `goose` · `openhands` (እንዲሁም ለ`opencode` · `crush` የconfig ቅንጥቦች)። የነበረው የመሣሪያ config በጭራሽ አይተሻሽልም።
 
 ---
 
-## 🤖 ተርሚናል / CLI ወኪሎች
+## 🤖 Terminal / CLI agents
 
-### Claude Code (ከAnthropic ጋር ተኳሃኝ)
+### Claude Code (ከAnthropic ጋር ተኳኋኝ)
 
-Claude Code እና Claude Agent SDK መሣሪያዎች ከAnthropic ጋር ተኳሃኝ በሆነው `/v1/messages` መጨረሻ ነጥብ (endpoint) በኩል ይገናኛሉ።
+Claude Code እና የClaude Agent SDK መሣሪያዎች በAnthropic-ተኳኋኝ የ`/v1/messages` መውጫ መንገድ ይገናኛሉ።
 
 ```bash
 # ANTHROPIC_BASE_URL is the ROOT (no /v1) — the CLI appends /v1/messages itself.
@@ -86,11 +88,11 @@ export ANTHROPIC_AUTH_TOKEN=plm_xxxxxxxxxxxxxxxx
 claude --model anthropic/gpt-4.1
 ```
 
-> ⚠️ `ANTHROPIC_BASE_URL` ውስጥ `/v1` **አያስገቡ** — ወደ `/v1/v1/messages` ይቀየርና ይከሽፋል። የመሣሪያ ጥሪዎች (tool calls) እና streaming ወደ OpenAI-ተኳሃኝ ሞዴሎች ቢመሩ እንኳ ከጫፍ እስከ ጫፍ ይሠራሉ።
+> ⚠️ በ`ANTHROPIC_BASE_URL` ውስጥ `/v1` አይጨምሩ — `/v1/v1/messages` ይሆናል እና ይወድቃል። Tool calls እና streaming ከጅማሬ እስከ ፍጻሜ ይሰራሉ፣ ወደ OpenAI-ተኳኋኝ ሞዴሎች ቢመራም ቢሆን።
 
 ### Codex CLI (Responses API)
 
-Codex በOpenAI Responses API (`/v1/responses`) በኩል ይገናኛል፤ የChat Completions መንገድ ከየካቲት 2026 ጀምሮ ከCodex ተወግዷል።
+Codex በOpenAI Responses API (`/v1/responses`) ይገናኛል፤ የChat Completions መንገድ ከCodex የተወገደው በፌብሩወሪ 2026 ነው።
 
 ```toml
 # ~/.codex/config.toml
@@ -165,15 +167,15 @@ export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
 ### Gemini CLI
 
-የላይኛው ጅረት (upstream) Gemini CLI ለውጫዊ OpenAI-ተኳሃኝ መጨረሻ ነጥቦች (endpoints) ደካማ ድጋፍ አለው፤ OpenAI-ተኳሃኝ ማጣቀሻ (wrapper) ወይም fork ሊያስፈልግዎ ይችላል።
+የላይ-ፍሰት Gemini CLI ለውጪ OpenAI-ተኳኋኝ መውጫ መንገዶች ደካማ ድጋፍ አለው፤ OpenAI-ተኳኋኝ wrapper ወይም fork ሊያስፈልግዎት ይችላል።
 
 ---
 
-## 🖥 IDE / GUI ወኪሎች
+## 🖥 IDE / GUI agents
 
 ### Cline · Roo Code · Kilo Code · Cursor
 
-**OpenAI Compatible** (ወይም **Custom OpenAI**)ን እንደ አቅራቢ (provider) ይምረጡ እና ይህን ይለጥፉ፦
+አቅራቢ ሆኖ **OpenAI Compatible** (ወይም **Custom OpenAI**) ይምረጡ እና ይለጥፉ፦
 
 ```text
 API Provider   →  OpenAI Compatible
@@ -182,7 +184,7 @@ API Key        →  plm_xxxxxxxxxxxxxxxx
 Model ID       →  gpt-4.1
 ```
 
-> ⚠️ ሁልጊዜ **የOpenAI Compatible ማስገቢያውን (slot)** ይጠቀሙ — ልዩ የOpenRouter ማስገቢያ ወደ openrouter.ai በጥብቅ ተያይዞ (hardcoded) ተቀምጦ ስለሆነ ይከሽፋል። **Cursor** በbase URL ውስጥ `/v1`ን እና ባዶ ያልሆነ የቁልፍ ሜዳ (field) ይጠይቃል። **Kilo Code** የታወቀ ችግር (#681) አለው፦ ብጁ (custom) base URL ወደ ሞዴል ዝርዝር (listing) አይተላለፍም — የሞዴል ID በእጅ ያስገቡ።
+> ⚠️ ሁሌም **የOpenAI Compatible ማስታወቂያ (slot)** ይጠቀሙ — ልዩ የOpenRouter ማስገቢያ ወደ openrouter.ai ጠንካራ ኮድ ስለሆነ ይወድቃል። **Cursor** በመሠረት URL ውስጥ `/v1` እና ባዶ ያልሆነ የቁልፍ ሜዳ ይፈልጋል። **Kilo Code** ለሞዴል ዝርዝር ማስተላለፍ ለራሱ መሠረት URL እንደማይተላለፍ የታወቀ ችግር (#681) አለበት — የሞዴል ID በእጅ ያስገቡ።
 
 ### Continue.dev
 
@@ -196,7 +198,7 @@ models:
     model: AUTODETECT
 ```
 
-በ`model: AUTODETECT` Continue የሞዴል ዝርዝሩን በራስ-ሰር ይጎትታል።
+በ`model: AUTODETECT` Continue የሞዴል ዝርዝርን በራስ-ሰር ይስበዋል።
 
 ### Zed
 
@@ -216,7 +218,7 @@ models:
 }
 ```
 
-የሜዳ ስሞች (field names) እንደ Zed ስሪት (version) ሊለያዩ ይችላሉ — የZed ሰነዶችን ይመልከቱ።
+የሜዳ ስሞች በZed እትም ሊለያዩ ይችላሉ — የZed ሰነዶችን ያረጋግጡ።
 
 ---
 
@@ -276,9 +278,9 @@ print(msg.content)
 
 ---
 
-## 🎨 Multimodal — ምስል · ድምፅ · ቪዲዮ
+## 🎨 Multimodal — image · audio · video
 
-ሁሉም ግብዓት-አይነቶች (modalities) በተመሳሳይ ቁልፍ ላይ የOpenAI-ተኳሃኝ HTTP መጨረሻ ነጥቦች (endpoints) ናቸው። ግብዓት-አይነቱን ከ[`GET /v1/models`](https://pleum.ai/models) ከሚደግፍ ሞዴል ይምረጡ።
+ሁሉም ሁነታዎች በዚያው ቁልፍ ላይ OpenAI-ተኳኋኝ HTTP መውጫ መንገዶች ናቸው። ከ[`GET /v1/models`](https://pleum.ai/models) ያንን ሁነታ የሚደግፍ ሞዴል ይምረጡ።
 
 ```bash
 # Image generation
@@ -305,33 +307,33 @@ curl https://router.pleum.ai/v1/video/generations \
   -d '{ "model": "MODEL_ID", "prompt": "a drone shot over a forest" }'
 ```
 
-### API ገጽታ (surface)
+### API surface
 
-| መጨረሻ ነጥብ (Endpoint) | ፕሮቶኮል |
+| Endpoint | Protocol |
 |---|---|
 | `POST /v1/chat/completions` | OpenAI Chat Completions (streaming, tools, vision) |
 | `POST /v1/messages` | Anthropic Messages (Claude Code, Agent SDK) |
 | `POST /v1/responses` | OpenAI Responses (Codex CLI) |
 | `POST /v1/embeddings` | OpenAI Embeddings |
-| `POST /v1/images/generations` | የምስል መፍጠር |
+| `POST /v1/images/generations` | Image generation |
 | `POST /v1/audio/speech` · `POST /v1/audio/transcriptions` | TTS · STT |
-| `POST /v1/video/generations` → `GET /v1/jobs/{id}` | Async ቪዲዮ |
-| `GET /v1/models` | የሞዴል ካታሎግ (ይፋዊ) |
-| `GET /v1/credits` | ቀሪ ሂሳብ (Balance) |
+| `POST /v1/video/generations` → `GET /v1/jobs/{id}` | Async video |
+| `GET /v1/models` | Model catalog (public) |
+| `GET /v1/credits` | Balance |
 
 ---
 
-## 🔌 ተጨማሪ ወኪሎች
+## 🔌 More agents
 
-እዚህ ያልተዘረዘሩ አብዛኞቹ ወኪሎች በተመሳሳይ መንገድ ይሠራሉ — የOpenAI-ተኳሃኝ base URLን ያዘጋጁ፦
+እዚህ ያልተዘረዘሩ አብዛኞቹ ወኪሎች በተመሳሳይ ሁኔታ ይሰራሉ — OpenAI-ተኳኋኝ መሠረት URL ያዘጋጁ፦
 
-**OpenHands · Open Interpreter · SWE-agent · Qwen Code · MetaGPT · GPT-Pilot · ChatDev · Tabby (chat) · Dyad · Plandex · bolt.diy · Forge · Kimi CLI · gptme · Letta** እና ሌሎችም።
+**OpenHands · Open Interpreter · SWE-agent · Qwen Code · MetaGPT · GPT-Pilot · ChatDev · Tabby (chat) · Dyad · Plandex · bolt.diy · Forge · Kimi CLI · gptme · Letta** እና ሌሎች።
 
-በAnthropic-ተኳሃኝ `/v1/messages` በኩል፦ **claude-code-router**ም ከ`ANTHROPIC_BASE_URL` ጋር ይገናኛል።
+በAnthropic-ተኳኋኝ የ`/v1/messages` መንገድ፦ **claude-code-router** እንዲሁም በ`ANTHROPIC_BASE_URL` ይገናኛል።
 
-**የሞዴል IDዎች**፦ በ`GET /v1/models` ወይም በ[ሞዴሎች ገጽ](https://pleum.ai/models) ላይ ያገኙዋቸዋል። Cline፣ Continue፣ OpenCode እና ሌሎችም ዝርዝሩን በራስ-ሰር ይጎትታሉ። የOpenRouter-ቅርጸት IDዎች (`openai/gpt-5.5`) በራስ-ሰር ይቀየራሉ።
+**Model IDs**፦ በ`GET /v1/models` ወይም በ[ሞዴሎች ገጽ](https://pleum.ai/models) ይፈልጉ። Cline, Continue, OpenCode እና ሌሎች ዝርዝሩን በራስ-ሰር ይሠበስባሉ። OpenRouter-ቅርጽ ያላቸው IDዎች (`openai/gpt-4.1`) በራስ-ሰር ይቀየራሉ።
 
-**LiteLLM proxy** (Aider፣ OpenHands፣ Open Interpreter፣ SWE-agent እና gptme በLiteLLM ላይ የተመሠረቱ ናቸውና በቀጥታ ይገናኛሉ — ነገር ግን LiteLLM proxy የሚያቆዩ ከሆነ)፦
+**LiteLLM proxy** (Aider, OpenHands, Open Interpreter, SWE-agent እና gptme በLiteLLM ላይ የተመሠረቱ ናቸው እና በቀጥታ ይገናኛሉ — ነገር ግን LiteLLM proxy ካቆዩ):
 
 ```yaml
 # litellm config.yaml
@@ -345,10 +347,10 @@ model_list:
 
 ---
 
-## አስተዋፅዖ ማድረግ (Contributing)
+## Contributing
 
-PleumRouterን እዚህ ካልተዘረዘረ መሣሪያ ጋር አሠርተውታል? PR እንኳን ደህና መጡ — **የተፈተነ** የውቅር (config) ቁራጭ (base URL፣ key env፣ የሞዴል ID ቅርጸት፣ እና ማንኛውም ወጥመዶች) ያለው ክፍል ይጨምሩ።
+እዚህ ካልተዘረዘረ መሣሪያ ጋር PleumRouterን ሰርተው አስተናገዱት? PRዎች እንኳን ደህና መጡ — **የተሞከረ** config ቅንጥብ (መሠረት URL፣ ቁልፍ env፣ የሞዴል ID ቅርጽ፣ እና ማንኛውም ልዩ ነጥብ) ካለው ክፍል ይጨምሩ።
 
-## ፈቃድ (License)
+## License
 
 [MIT](LICENSE)
