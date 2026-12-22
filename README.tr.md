@@ -2,77 +2,83 @@
 
 # PleumRouter nasıl kullanılır
 
-**480+ AI modeli için tek bir API anahtarı — OpenAI uyumlu, KRW olarak faturalandırılır.**
+**350+ AI modeli için tek bir API anahtarı — OpenAI uyumlu, KRW olarak faturalandırılır.**
 
-[Web sitesi](https://pleum.ai) · [Dokümanlar](https://pleum.ai/docs) · [Modeller](https://pleum.ai/models) · [Playground](https://pleum.ai/playground)
+[Web sitesi](https://router.pleum.ai) · [Dokümanlar](https://router.pleum.ai/docs) · [Modeller](https://router.pleum.ai/models) · [Playground](https://router.pleum.ai/playground)
 
 [![npm](https://img.shields.io/npm/v/pleumrouter?label=pleum%20CLI)](https://www.npmjs.com/package/pleumrouter)
-[![models](https://img.shields.io/badge/models-480%2B-8A2BE2)](https://pleum.ai/models)
-[![providers](https://img.shields.io/badge/providers-65-blue)](https://pleum.ai/models)
+[![models](https://img.shields.io/badge/models-350%2B-8A2BE2)](https://router.pleum.ai/models)
 
 English · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁体中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
 
 </div>
 
-PleumRouter, Kore pazarı için üretilmiş bir AI ağ geçididir: tek bir anahtar (`plm_…`), tek bir base URL, 65 sağlayıcıdan 480+ model — GPT, Claude, Gemini, DeepSeek, Qwen, EXAONE ve dahası. **OpenAI Chat Completions**, **Anthropic Messages** ve **OpenAI Responses** protokollerini konuşur, böylece neredeyse her kodlama aracısı, IDE eklentisi ve SDK, tek satırlık bir config değişikliğiyle bağlanır. Metin, embeddings, görüntü, konuşma ve video aynı anahtardan geçer.
+PleumRouter, Kore pazarı için üretilmiş bir AI ağ geçididir: tek bir anahtar (`plm_…`), tek bir base URL, 350+ model — GPT, Claude, Gemini, DeepSeek, Qwen, Solar ve dahası. **OpenAI Chat Completions**, **OpenAI Responses**, **Anthropic Messages** ve **Google Gemini** protokollerini konuşur, böylece neredeyse her kodlama aracısı, IDE eklentisi ve SDK küçük bir config değişikliğiyle bağlanır. Metin, embeddings, görüntü, konuşma, müzik, video ve 3D aynı anahtardan geçer.
 
-**Neden PleumRouter?** Her sağlayıcı için yabancı kredi kartı ve USD faturalarıyla uğraşmak yerine **KRW kredisini bir kez** doldurursunuz ve her model — OpenAI, Anthropic, Google ve diğer 62'si — aynı bakiyeden çeker; Kore vergi faturası (세금계산서) mevcuttur. Kayıt olunca **₩1,000 ücretsiz kredi** alırsınız; ilk yüklemeniz **₩5,000 bonus**'u açar. PIPA (Güney Kore gizlilik yasası) uyumluluğu yerleşiktir.
+**Neden PleumRouter?** Her sağlayıcı için yabancı kredi kartı ve USD faturalarıyla uğraşmak yerine **KRW kredisini bir kez** doldurursunuz ve her model aynı bakiyeden çeker. Model fiyatlarına ek kâr payı eklenmez ve aylık ücret yoktur; yükleme yaparken platform ücreti uygulanır. Kore vergi faturaları (세금계산서) işletme doğrulamasından sonra talep üzerine düzenlenir ve PII maskeleme API anahtarı bazında açılabilir.
 
-Bu repo **doğrulanmış entegrasyon tariflerini** toplar. Aşağıdaki her kod parçası canlı ağ geçidine karşı test edilmiştir.
+Bu repo, [resmi cookbook](https://router.pleum.ai/docs/cookbook) ile uyumlu entegrasyon tariflerini toplar. Dokümanlar ve canlı model kataloğuyla son kontrol: 2026-12-22.
+
+> ⚠️ API sunucusu `apirouter.pleum.ai` adresidir. Bir aracı eski `router.pleum.ai/v1` base URL'siyle ayarladıysanız değiştirin.
 
 ## Başlarken
 
-1. [Kayıt olun](https://pleum.ai/signup) → Panel → **API Keys** → bir anahtar çıkarın (`plm_` ile başlar).
+1. [Kayıt olun](https://router.pleum.ai/signup) → Panel → **API Keys** → bir anahtar çıkarın (`plm_` ile başlar).
 2. Aracınızı base URL'ye yönlendirin:
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
-export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
-# Some agents (OpenCode, Crush) read PLEUM_API_KEY — same key, set both.
 export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
+# Bazı araçlar bunun yerine OPENAI_BASE_URL okur — değer aynı, ikisini de ayarlayın.
+export OPENAI_BASE_URL=$OPENAI_API_BASE
+export OPENAI_API_KEY=$PLEUM_API_KEY
 ```
 
 3. Duman testi:
 
 ```bash
-curl https://router.pleum.ai/v1/models \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx"
+curl https://apirouter.pleum.ai/v1/chat/completions \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "model": "gpt-5.5", "messages": [{ "role": "user", "content": "Hello!" }] }'
 ```
 
-Kayıtta ₩1,000 ücretsiz kredi ve ilk yüklemede ₩5,000 bonus kazanırsınız.
+Güncel ücretler ve kayıt bonusları [fiyatlandırma sayfasında](https://router.pleum.ai/docs/pricing) yer alır.
 
 ## Entegrasyonlar
 
 | Kategori | Araçlar |
 |---|---|
-| [⚡ Tek komut başlatıcı](#-pleum-cli--the-fast-path) | `pleum` CLI |
-| [🤖 Terminal kodlama aracıları](#-terminal--cli-agents) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands |
-| [🖥 IDE / GUI araçları](#-ide--gui-agents) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
-| [📦 SDK'lar](#-sdks) | OpenAI SDK (Python/JS), Anthropic SDK |
-| [🎨 Çok modlu API](#-multimodal--image--audio--video) | Images, TTS, STT, Video, Embeddings |
-| [🔌 Geri kalan her şey](#-more-agents) | OpenRouter tarzı ID'ler, LiteLLM proxy, 15+ ek araç |
+| [⚡ Tek komut başlatıcı](#cli) | `pleum` CLI |
+| [🤖 Terminal kodlama aracıları](#terminal) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands, Gemini CLI, Antigravity CLI |
+| [🖥 IDE / GUI aracıları](#ide) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed, Claude Desktop, Codex Desktop |
+| [📦 SDK'ler](#sdks) | OpenAI SDK (Python/JS), Anthropic SDK, Google Gen AI SDK |
+| [🎨 Çok modlu API](#multimodal) | Images, TTS, STT, Video, Embeddings |
+| [🔌 Geri kalan her şey](#more) | OpenRouter tarzı ID'ler, LiteLLM proxy, 15+ ek araç |
 
 ---
 
-## ⚡ pleum CLI — the fast path
+## <a id="cli"></a>⚡ pleum CLI — the fast path
 
-Resmi CLI, favori aracınızı PleumRouter'a bağlı halde başlatır. Hiçbir config dosyasına dokunulmaz.
+Resmi CLI, favori aracınızı PleumRouter'a bağlı halde başlatır.
 
 ```bash
 npm install -g pleumrouter        # or: curl -fsSL https://router.pleum.ai/install | sh
 
-pleum login                       # browser login, key auto-issued & saved
-pleum launch claude --model claude-sonnet-4-6
-pleum launch codex  --model gpt-4.1
-pleum run gpt-4.1                 # terminal chat REPL
+pleum login                       # tarayıcıyla giriş (SSH/CI: pleum login --device)
+pleum claude                      # ayrıca: pleum codex · pleum agy · pleum opencode
+pleum launch aider --model gpt-5.5
+pleum run gpt-5.4-mini            # terminalde sohbet REPL'i
 pleum models                      # list all models with pricing
 ```
 
-Otomatik başlatma için desteklenen: `claude` · `aider` · `codex` · `goose` · `openhands` (ayrıca `opencode` · `crush` için config parçaları). Mevcut araç config'leriniz asla değiştirilmez.
+Otomatik başlatma için desteklenen: `claude` · `codex` · `agy` · `opencode` · `aider` · `goose` · `openhands` · `omp` · `hermes` · `qwen` · `copilot` · `gemini` · `pi` · `crush` · `minimax` · `mimo` · `openclaw` · `plandex` · `interpreter`.
+
+`pleum launch`, ayarlarını yalnızca o çalıştırmaya uygular. Tek istisna Antigravity'dir (`agy`): `settings.json` dosyası çalışma sırasında değiştirilir ve çıkışta geri yüklenir.
 
 ---
 
-## 🤖 Terminal / CLI agents
+## <a id="terminal"></a>🤖 Terminal / CLI agents
 
 ### Claude Code (Anthropic uyumlu)
 
@@ -80,13 +86,14 @@ Claude Code ve Claude Agent SDK araçları, Anthropic uyumlu `/v1/messages` uç 
 
 ```bash
 # ANTHROPIC_BASE_URL is the ROOT (no /v1) — the CLI appends /v1/messages itself.
-export ANTHROPIC_BASE_URL=https://router.pleum.ai
-# The official CLI prefers ANTHROPIC_API_KEY; set both to be safe.
-export ANTHROPIC_API_KEY=plm_xxxxxxxxxxxxxxxx
+export ANTHROPIC_BASE_URL=https://apirouter.pleum.ai
 export ANTHROPIC_AUTH_TOKEN=plm_xxxxxxxxxxxxxxxx
+export ANTHROPIC_API_KEY=""       # açıkça boş olmalı
 
-claude --model anthropic/gpt-4.1
+claude --model claude-sonnet-5
 ```
+
+Daha önce Claude Code'da oturum açtıysanız bir kez `/logout` çalıştırın, yeniden başlatın ve base URL'yi `/status` ile kontrol edin.
 
 > ⚠️ `ANTHROPIC_BASE_URL`'ye `/v1` koymayın — `/v1/v1/messages` olur ve başarısız olur. Araç çağrıları ve akış uçtan uca çalışır, OpenAI uyumlu modellere yönlendirildiğinde bile.
 
@@ -97,14 +104,15 @@ Codex, OpenAI Responses API (`/v1/responses`) ile bağlanır; Chat Completions y
 ```toml
 # ~/.codex/config.toml
 # model / model_provider are document-root keys (must be above the [table]).
-model = "gpt-4.1"
+model = "gpt-6-sol"
 model_provider = "pleum"
 
 [model_providers.pleum]
 name = "PleumRouter"
-base_url = "https://router.pleum.ai/v1"   # Codex appends /responses → /v1/responses
+base_url = "https://apirouter.pleum.ai/v1"   # Codex appends /responses → /v1/responses
 env_key = "PLEUM_API_KEY"
 wire_api = "responses"                      # Codex supports only the Responses API
+supports_websockets = false
 ```
 
 ```bash
@@ -114,10 +122,10 @@ export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx && codex
 ### Aider
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
 export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
-aider --model openai/gpt-4.1
+aider --model openai/gpt-5.5
 ```
 
 ### OpenCode
@@ -125,15 +133,17 @@ aider --model openai/gpt-4.1
 ```jsonc
 // opencode.json   (or: /connect → Other)
 {
+  "$schema": "https://opencode.ai/config.json",
+  "model": "pleum/gpt-6-sol",
   "provider": {
     "pleum": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "PleumRouter",
       "options": {
-        "baseURL": "https://router.pleum.ai/v1",
+        "baseURL": "https://apirouter.pleum.ai/v1",
         "apiKey": "{env:PLEUM_API_KEY}"
       },
-      "models": { "gpt-4.1": {} }
+      "models": { "gpt-6-sol": {}, "claude-sonnet-5": {} }
     }
   }
 }
@@ -147,9 +157,9 @@ aider --model openai/gpt-4.1
   "providers": {
     "pleum": {
       "type": "openai-compat",
-      "base_url": "https://router.pleum.ai/v1",
+      "base_url": "https://apirouter.pleum.ai/v1",
       "api_key": "$PLEUM_API_KEY",
-      "models": [{ "id": "gpt-4.1", "name": "gpt-4.1" }]
+      "models": [{ "id": "gpt-5.5", "name": "gpt-5.5" }]
     }
   }
 }
@@ -158,20 +168,36 @@ aider --model openai/gpt-4.1
 ### Goose · OpenHands
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
 export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
+# Yalnızca Goose
+export GOOSE_PROVIDER=openai
+export OPENAI_HOST=https://apirouter.pleum.ai
+export OPENAI_BASE_PATH=v1/chat/completions
+
 # Goose / OpenHands: prefix the model id with openai/
-#   model = openai/gpt-4.1
+#   model = openai/gpt-5.5
 ```
 
-### Gemini CLI
+### Gemini CLI · Antigravity CLI
 
-Akış yukarısı Gemini CLI, harici OpenAI uyumlu uç noktalar için zayıf destek sunar; OpenAI uyumlu bir sarmalayıcı veya çatallanmış sürüm gerekebilir.
+İkisi de Google'ın yerel `/v1beta` biçimini kullanır, bu yüzden base URL `/v1beta` olmadan kök adrestir.
+
+```bash
+export GOOGLE_GEMINI_BASE_URL=https://apirouter.pleum.ai
+export GEMINI_API_KEY=plm_xxxxxxxxxxxxxxxx
+export GOOGLE_API_KEY=$GEMINI_API_KEY
+
+gemini --model google/gemini-3.8-flash
+agy --model gemini-3.8-flash
+```
+
+> ⚠️ `~/.gemini/antigravity-cli/settings.json` dosyası `"modelProvider": "gemini"` içermedikçe Antigravity anahtarı yok sayar. `pleum agy` bunu sizin için halleder.
 
 ---
 
-## 🖥 IDE / GUI agents
+## <a id="ide"></a>🖥 IDE / GUI agents
 
 ### Cline · Roo Code · Kilo Code · Cursor
 
@@ -179,12 +205,12 @@ Sağlayıcı olarak **OpenAI Compatible** (veya **Custom OpenAI**) seçin ve şu
 
 ```text
 API Provider   →  OpenAI Compatible
-Base URL       →  https://router.pleum.ai/v1
+Base URL       →  https://apirouter.pleum.ai/v1
 API Key        →  plm_xxxxxxxxxxxxxxxx
-Model ID       →  gpt-4.1
+Model ID       →  gpt-5.5
 ```
 
-> ⚠️ Her zaman **OpenAI Compatible yuvasını** kullanın — özel OpenRouter girişi openrouter.ai'ye sabit kodlanmıştır ve başarısız olur. **Cursor**, base URL'de `/v1` ve boş olmayan bir anahtar alanı gerektirir. **Kilo Code**, özel base URL'nin model listelemeye iletilmemesiyle ilgili bilinen bir soruna (#681) sahiptir — model ID'sini elle girin.
+> ⚠️ Her zaman **OpenAI Compatible yuvasını** kullanın — özel OpenRouter girişi openrouter.ai'ye sabit kodlanmıştır ve başarısız olur. **Cursor**, base URL'de `/v1` ve boş olmayan bir anahtar alanı gerektirir. **Kilo Code**: model listesi boş kalırsa model ID'sini elle girin.
 
 ### Continue.dev
 
@@ -193,7 +219,7 @@ Model ID       →  gpt-4.1
 models:
   - name: PleumRouter
     provider: openai
-    apiBase: https://router.pleum.ai/v1
+    apiBase: https://apirouter.pleum.ai/v1
     apiKey: plm_xxxxxxxxxxxxxxxx
     model: AUTODETECT
 ```
@@ -208,9 +234,9 @@ models:
   "language_models": {
     "openai_compatible": {
       "PleumRouter": {
-        "api_url": "https://router.pleum.ai/v1",
+        "api_url": "https://apirouter.pleum.ai/v1",
         "available_models": [
-          { "name": "gpt-4.1", "max_tokens": 128000 }
+          { "name": "gpt-5.5", "max_tokens": 1050000 }
         ]
       }
     }
@@ -220,9 +246,25 @@ models:
 
 Alan adları Zed sürümüne göre değişebilir — Zed dokümanlarına bakın.
 
+### Claude Desktop · Codex Desktop
+
+**Codex Desktop**: `pleum wire codex` çalıştırın. Bu komut `~/.codex/config.toml` dosyasına özel bir anahtar ve PleumRouter sağlayıcısını yazar; ardından siz `pleum unwire codex` çalıştırana kadar Codex kullanımı PleumRouter kredinizden faturalandırılır.
+
+**Claude Desktop**: Geliştirici modunu açın (Help → Troubleshooting → Enable Developer Mode), Developer → Configure Third-Party Inference bölümünü açın ve şunları girin:
+
+```text
+Connection            Gateway
+Gateway base URL      https://apirouter.pleum.ai
+Credential kind       Static API key
+Gateway API key       plm_xxxxxxxxxxxxxxxx
+Gateway auth scheme   bearer
+```
+
+Tam kılavuzlar: [Codex Desktop](https://router.pleum.ai/docs/cookbook/codex-desktop) · [Claude Desktop](https://router.pleum.ai/docs/cookbook/claude-desktop)
+
 ---
 
-## 📦 SDKs
+## <a id="sdks"></a>📦 SDKs
 
 ### OpenAI SDK (Python)
 
@@ -230,12 +272,12 @@ Alan adları Zed sürümüne göre değişebilir — Zed dokümanlarına bakın.
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://router.pleum.ai/v1",
+    base_url="https://apirouter.pleum.ai/v1",
     api_key="plm_xxxxxxxxxxxxxxxx",
 )
 
 resp = client.chat.completions.create(
-    model="gpt-4.1",
+    model="gpt-5.5",
     messages=[{"role": "user", "content": "Hello!"}],
 )
 print(resp.choices[0].message.content)
@@ -247,12 +289,12 @@ print(resp.choices[0].message.content)
 import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://router.pleum.ai/v1",
+  baseURL: "https://apirouter.pleum.ai/v1",
   apiKey: "plm_xxxxxxxxxxxxxxxx",
 });
 
 const resp = await client.chat.completions.create({
-  model: "gpt-4.1",
+  model: "gpt-5.5",
   messages: [{ role: "user", content: "Hello!" }],
 });
 console.log(resp.choices[0].message.content);
@@ -264,47 +306,63 @@ console.log(resp.choices[0].message.content);
 import anthropic
 
 client = anthropic.Anthropic(
-    base_url="https://router.pleum.ai",   # root, no /v1 — SDK appends /v1/messages
+    base_url="https://apirouter.pleum.ai",   # kök adres, /v1 yok — SDK /v1/messages ekler
     api_key="plm_xxxxxxxxxxxxxxxx",
 )
 
 msg = client.messages.create(
-    model="gpt-4.1",                      # any PleumRouter model works
+    model="claude-sonnet-5",
     max_tokens=1024,
     messages=[{"role": "user", "content": "Hello!"}],
 )
 print(msg.content)
 ```
 
+### Google Gen AI SDK
+
+```python
+from google import genai
+
+client = genai.Client(
+    api_key="plm_xxxxxxxxxxxxxxxx",
+    http_options=genai.types.HttpOptions(
+        base_url="https://apirouter.pleum.ai", api_version="v1beta"
+    ),
+)
+
+resp = client.models.generate_content(model="gemini-3.8-flash", contents="Hello!")
+print(resp.text)
+```
+
 ---
 
-## 🎨 Multimodal — image · audio · video
+## <a id="multimodal"></a>🎨 Multimodal — image · audio · video
 
-Tüm modaliteler aynı anahtarda OpenAI uyumlu HTTP uç noktalarıdır. [`GET /v1/models`](https://pleum.ai/models) üzerinden o modaliteyi destekleyen bir model seçin.
+Bu uç noktalar aynı anahtarı kullanır. OpenAI'da karşılığı olan yerlerde yollar onu izler, ancak kabul edilen parametreler modele bağlıdır — [API referansına](https://router.pleum.ai/docs/api) bakın. Her modalite için başka modeller bulmak üzere [`GET /v1/models`](https://router.pleum.ai/models) kullanın.
 
 ```bash
 # Image generation
-curl https://router.pleum.ai/v1/images/generations \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/images/generations \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "prompt": "a red bicycle", "n": 1, "size": "1024x1024" }'
+  -d '{ "model": "seedream-5-0-260128", "prompt": "a red bicycle", "response_format": "url" }'
 
 # Text-to-speech (returns audio bytes; cost in X-Cost-Krw header)
-curl https://router.pleum.ai/v1/audio/speech \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/audio/speech \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "input": "Hello there", "voice": "alloy" }' --output speech.mp3
+  -d '{ "model": "gemini-3.8-flash-tts", "input": "Hello there", "voice": "Kore", "response_format": "wav" }' --output speech.wav
 
 # Speech-to-text (multipart upload)
-curl https://router.pleum.ai/v1/audio/transcriptions \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
-  -F model=MODEL_ID -F file=@audio.mp3
+curl https://apirouter.pleum.ai/v1/audio/transcriptions \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
+  -F model=whisper-1 -F "file=@audio.mp3;type=audio/mpeg"
 
 # Video generation is async: POST returns a job_id, then poll GET /v1/jobs/{job_id}
-curl https://router.pleum.ai/v1/video/generations \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/video/generations \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "prompt": "a drone shot over a forest" }'
+  -d '{ "model": "dreamina-seedance-2-0-260128", "prompt": "a drone shot over a forest", "duration_seconds": 8, "resolution": "720p" }'
 ```
 
 ### API surface
@@ -314,16 +372,19 @@ curl https://router.pleum.ai/v1/video/generations \
 | `POST /v1/chat/completions` | OpenAI Chat Completions (streaming, tools, vision) |
 | `POST /v1/messages` | Anthropic Messages (Claude Code, Agent SDK) |
 | `POST /v1/responses` | OpenAI Responses (Codex CLI) |
+| `POST /v1beta/models/{model}:generateContent` | Google Gemini (Gemini CLI, Antigravity CLI) |
 | `POST /v1/embeddings` | OpenAI Embeddings |
-| `POST /v1/images/generations` | Image generation |
+| `POST /v1/images/generations` · `POST /v1/images/edits` | Görüntü oluşturma · düzenleme |
 | `POST /v1/audio/speech` · `POST /v1/audio/transcriptions` | TTS · STT |
+| `POST /v1/audio/generations` → `GET /v1/jobs/{id}` | Asenkron müzik |
 | `POST /v1/video/generations` → `GET /v1/jobs/{id}` | Async video |
+| `POST /v1/3d/generations` → `GET /v1/jobs/{id}` | Asenkron 3D |
 | `GET /v1/models` | Model catalog (public) |
 | `GET /v1/credits` | Balance |
 
 ---
 
-## 🔌 More agents
+## <a id="more"></a>🔌 More agents
 
 Burada listelenmeyen çoğu araç aynı şekilde çalışır — OpenAI uyumlu base URL'yi ayarlayın:
 
@@ -331,17 +392,17 @@ Burada listelenmeyen çoğu araç aynı şekilde çalışır — OpenAI uyumlu b
 
 Anthropic uyumlu `/v1/messages` üzerinden: **claude-code-router** da `ANTHROPIC_BASE_URL` ile bağlanır.
 
-**Model ID'leri**: `GET /v1/models`'de veya [modeller sayfasında](https://pleum.ai/models) bulun. Cline, Continue, OpenCode ve diğerleri listeyi otomatik çeker. OpenRouter formatındaki ID'ler (`openai/gpt-4.1`) otomatik dönüştürülür.
+**Model ID'leri**: `GET /v1/models`'de veya [modeller sayfasında](https://router.pleum.ai/models) bulun. Continue listeyi otomatik çeker; OpenCode ve bazı diğer araçlarda modellerin config dosyasına yazılması gerekir. OpenRouter formatındaki ID'ler (`openai/gpt-5.5`) otomatik dönüştürülür.
 
 **LiteLLM proxy** (Aider, OpenHands, Open Interpreter, SWE-agent ve gptme LiteLLM tabanlıdır ve doğrudan bağlanır — ama bir LiteLLM proxy tutarsanız):
 
 ```yaml
 # litellm config.yaml
 model_list:
-  - model_name: pleum-gpt-4.1
+  - model_name: pleum-gpt-5.5
     litellm_params:
-      model: openai/gpt-4.1                          # openai/ prefix → OpenAI-compat route
-      api_base: https://router.pleum.ai/v1           # do NOT append /chat/completions
+      model: openai/gpt-5.5                          # openai/ prefix → OpenAI-compat route
+      api_base: https://apirouter.pleum.ai/v1        # /chat/completions eklemeyin
       api_key: os.environ/PLEUM_API_KEY
 ```
 
