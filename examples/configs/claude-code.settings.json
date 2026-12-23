@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://apirouter.pleum.ai",
+    "ANTHROPIC_AUTH_TOKEN": "plm_xxxxxxxxxxxxxxxx",
+    "ANTHROPIC_API_KEY": "",
+    "API_TIMEOUT_MS": "3000000"
+  }
+}

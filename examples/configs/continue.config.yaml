@@ -1,0 +1,7 @@
+# ~/.continue/config.yaml
+models:
+  - name: PleumRouter
+    provider: openai
+    apiBase: https://apirouter.pleum.ai/v1
+    apiKey: plm_xxxxxxxxxxxxxxxx
+    model: AUTODETECT

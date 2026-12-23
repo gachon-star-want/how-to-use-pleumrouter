@@ -1,0 +1,70 @@
+# PleumRouter guide
+
+> How to use PleumRouter, an AI gateway that gives one API key for models from many providers through OpenAI, Anthropic and Gemini compatible APIs, billed in Korean won (KRW). API base URL: https://apirouter.pleum.ai/v1. Website: https://router.pleum.ai.
+
+Official docs win if they differ from this guide: https://router.pleum.ai/llms.txt. Every page below also exists in Korean under docs/ko/.
+
+## Start here
+
+- [Getting started with PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/getting-started.md): Sign-up to first call and cost check
+- [Connect Claude Code or Codex if you have never used a terminal](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/for-beginners.md): Connect Claude Code or Codex with no terminal experience
+- [Using the dashboard](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/dashboard.md): Where to find keys, budgets and usage in the web console
+- [PleumRouter glossary](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/glossary.md): What the words mean
+- [Frequently asked questions (FAQ)](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/faq.md): Frequently asked questions
+- [Troubleshooting](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/troubleshooting.md): Symptoms, causes and fixes
+
+## Billing and teams
+
+- [Billing and payments](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/billing.md): Top-ups, how charges work, tax invoices, refunds
+- [Cost control](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/cost-control.md): Budget caps and usage reports
+- [Teams](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/teams.md): Workspace invites, roles and team budgets
+- [Students, research funds and grants](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/funding.md): Student waiver, research funds and grants
+
+## Models and routing
+
+- [Models](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/models.md): Choosing a model and writing its ID
+- [Routing](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/routing.md): Retries, fallback, Auto, routing policies, presets
+- [Prompt caching](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/caching.md): Lower input cost with prompt caching
+- [BYOK (Bring Your Own Key)](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/byok.md): Use your own provider key
+- [Migrate from OpenRouter to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/migrate-from-openrouter.md): Move over from OpenRouter
+
+## API
+
+- [API basics](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/api-basics.md): Auth, base URLs and the four request formats
+- [Chat features: tool calling, structured outputs, vision, reasoning, web search](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/chat-features.md): Tool calling, structured output, vision, reasoning, web search
+- [Errors and limits](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/errors-and-limits.md): Error codes, retries and limits
+- [API index](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/api-index.md): Table of every endpoint
+- [Image generation and editing](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/images.md): Image generation and editing
+- [Speech, transcription and realtime voice](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/audio.md): Speech, transcription and realtime voice
+- [Video generation](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/video.md): Video generation and job polling
+- [Music and 3D generation](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/music-and-3d.md): Music and 3D generation
+- [Security and privacy](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/security-and-privacy.md): Key handling, PII masking and data location
+
+## Connect a tool
+
+- [pleum CLI manual](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/cli.md): Full pleum CLI manual
+- [Connect Claude Code to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/claude-code.md): Claude Code
+- [Connect Claude Desktop to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/claude-desktop.md): Claude Desktop
+- [Connect Codex CLI to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/codex.md): Codex CLI
+- [Connect Codex Desktop to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/codex-desktop.md): Codex Desktop
+- [Connect OpenCode to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/opencode.md): OpenCode
+- [Connect Gemini CLI to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/gemini-cli.md): Gemini CLI
+- [Connect Antigravity CLI (agy) to PleumRouter](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/antigravity.md): Antigravity CLI
+- [Cursor](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/cursor.md): Cursor
+- [Cline · Roo Code · Kilo Code](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/cline-roo-kilo.md): Cline, Roo Code, Kilo Code
+- [Continue](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/continue.md): Continue
+- [Zed](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/zed.md): Zed
+- [Aider](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/aider.md): Aider
+- [Goose](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/goose.md): Goose
+- [OpenHands](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/openhands.md): OpenHands
+- [Crush](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/crush.md): Crush
+- [Qwen Code](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/qwen-code.md): Qwen Code
+- [More coding agents](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/more-agents.md): MiniMax Code, MiMo Code, OpenClaw and others
+- [LiteLLM](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/litellm.md): LiteLLM proxy
+- [MCP server](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/mcp.md): Official MCP server
+- [AI SDK](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/ai-sdk.md): Vercel AI SDK
+- [GitHub Actions](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/docs/en/tools/github-actions.md): GitHub Actions
+
+## Examples
+
+- [Example index](https://raw.githubusercontent.com/gachon-star-want/how-to-use-pleumrouter/main/examples/README.md): runnable Python, Node.js and curl scripts, and tool config files

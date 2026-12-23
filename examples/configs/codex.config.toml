@@ -1,0 +1,12 @@
+# ~/.codex/config.toml
+# Set the key in your shell: export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx
+model = "gpt-6-sol"
+model_provider = "pleum"
+model_reasoning_effort = "high"
+
+[model_providers.pleum]
+name = "PleumRouter"
+base_url = "https://apirouter.pleum.ai/v1" # stops at /v1; Codex appends /responses
+env_key = "PLEUM_API_KEY"
+wire_api = "responses"
+supports_websockets = false

@@ -1,0 +1,14 @@
+// Zed settings.json. Do not put the key here: enter it in Agent Settings > LLM Providers.
+{
+  "language_models": {
+    "openai_compatible": {
+      "PleumRouter": {
+        "api_url": "https://apirouter.pleum.ai/v1",
+        "available_models": [
+          // max_tokens is the model's context window, not its output limit
+          { "name": "gpt-5.5", "max_tokens": 1050000 }
+        ]
+      }
+    }
+  }
+}

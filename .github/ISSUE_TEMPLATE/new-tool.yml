@@ -1,0 +1,15 @@
+name: Request a tool guide / 도구 연결 문서 요청
+description: Ask for a guide for a tool that is not covered yet. / 아직 없는 도구의 연결 문서를 요청합니다.
+labels: [enhancement]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name and link / 도구 이름과 링크
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried / 시도한 설정
+      description: Remove API keys first. / API 키는 지우고 적어 주십시오.
