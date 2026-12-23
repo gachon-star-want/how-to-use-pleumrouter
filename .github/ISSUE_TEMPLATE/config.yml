@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing or API problems / 계정·결제·API 문의
+    url: https://router.pleum.ai/docs/faq
+    about: This repo covers the guide only. For your account, email support@pleum.ai. / 이 레포는 문서만 다룹니다. 계정 문의는 support@pleum.ai로 보내 주십시오.

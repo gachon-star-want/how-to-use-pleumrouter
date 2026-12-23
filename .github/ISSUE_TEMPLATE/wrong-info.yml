@@ -1,0 +1,26 @@
+name: Wrong or outdated guide / 문서 오류 제보
+description: A setting, link, model id or explanation in this guide is wrong. / 설정·링크·모델 ID·설명이 틀렸습니다.
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ Never paste your API key. / API 키를 절대 붙여넣지 마십시오."
+  - type: input
+    id: page
+    attributes:
+      label: Page / 문서 위치
+      placeholder: docs/ko/tools/codex.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong / 틀린 내용
+      description: Include the error message with keys removed. / 오류 메시지는 키를 지우고 적어 주십시오.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool and version / 도구와 버전
+      placeholder: Codex CLI 1.2.3, macOS

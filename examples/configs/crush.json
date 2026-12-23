@@ -1,0 +1,10 @@
+{
+  "providers": {
+    "pleum": {
+      "type": "openai-compat",
+      "base_url": "https://apirouter.pleum.ai/v1",
+      "api_key": "$PLEUM_API_KEY",
+      "models": [{ "id": "gpt-5.5", "name": "gpt-5.5" }]
+    }
+  }
+}
