@@ -2,77 +2,83 @@
 
 # PleumRouter 使用指南
 
-**一個 API 金鑰,解鎖 480+ AI 模型 — 相容 OpenAI,以 KRW(韓元)計費.**
+**一組 API 金鑰呼叫 350+ 個 AI 模型 — 相容 OpenAI,以 KRW 計費。**
 
-[官網](https://pleum.ai) · [文件](https://pleum.ai/docs) · [模型](https://pleum.ai/models) · [試用場](https://pleum.ai/playground)
+[官網](https://router.pleum.ai) · [文件](https://router.pleum.ai/docs) · [模型](https://router.pleum.ai/models) · [試用場](https://router.pleum.ai/playground)
 
 [![npm](https://img.shields.io/npm/v/pleumrouter?label=pleum%20CLI)](https://www.npmjs.com/package/pleumrouter)
-[![models](https://img.shields.io/badge/models-480%2B-8A2BE2)](https://pleum.ai/models)
-[![providers](https://img.shields.io/badge/providers-65-blue)](https://pleum.ai/models)
+[![models](https://img.shields.io/badge/models-350%2B-8A2BE2)](https://router.pleum.ai/models)
 
 English · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [Ελληνικά](README.el.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Română](README.ro.md) · [Magyar](README.hu.md) · [Svenska](README.sv.md) · [Dansk](README.da.md) · [Norsk](README.nb.md) · [Suomi](README.fi.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Српски](README.sr.md) · [Slovenščina](README.sl.md) · [Lietuvių](README.lt.md) · [Latviešu](README.lv.md) · [Eesti](README.et.md) · [Kiswahili](README.sw.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ខ្មែរ](README.km.md) · [မြန်မာ](README.my.md) · [नेपाली](README.ne.md) · [Монгол](README.mn.md) · [ქართული](README.ka.md) · [Հայերեն](README.hy.md) · [አማርኛ](README.am.md) · [Filipino](README.tl.md) · [Català](README.ca.md) · [Íslenska](README.is.md)
 
 </div>
 
-PleumRouter 是為韓國市場打造的 AI 閘道:一個金鑰(`plm_…`)、一個 base URL、匯聚 65 家供應商的 480+ 模型 — GPT、Claude、Gemini、DeepSeek、Qwen、EXAONE 等一應俱全。它同時支援 **OpenAI Chat Completions**、**Anthropic Messages** 與 **OpenAI Responses** 三種協定,幾乎所有 coding agent、IDE 外掛與 SDK 只要改一行設定即可接上。文字、嵌入、影像、語音、影片全部走同一把金鑰。
+PleumRouter 是專為韓國市場打造的 AI 閘道:一組金鑰(`plm_…`)、一個基礎 URL、350+ 個模型 — GPT、Claude、Gemini、DeepSeek、Qwen、Solar 等。它支援 **OpenAI Chat Completions**、**OpenAI Responses**、**Anthropic Messages** 與 **Google Gemini**,因此幾乎所有程式代理、IDE 外掛與 SDK 只要稍微修改設定即可接上。文字、向量嵌入、圖像、語音、音樂、影片和 3D 全部使用同一組金鑰。
 
-**為什麼選 PleumRouter?** 與其逐家供應商去申請外幣信用卡、處理美元帳單,不如一次充值 **KRW 額度** — OpenAI、Anthropic、Google 等 65 家的模型全部從同一餘額扣費,並可開立韓國稅務發票(세금계산서,即韓國版加值稅發票)。註冊即送 **₩1,000 免費額度**,首次儲值再解鎖 **₩5,000 獎勵。韓國 PIPA(個人資訊保護法)合規已內建。
+**為什麼選擇 PleumRouter?** 不必為每家供應商分別應付境外信用卡與美元帳單,只要**儲值一次 KRW 點數**,所有模型都從同一筆餘額扣款。模型價格不加價,也沒有月費;儲值時收取平台手續費。韓國稅務發票(세금계산서)在完成企業驗證後可依申請開立,PII 遮罩可依 API 金鑰啟用。
 
-本倉庫收錄的是**經過實測的接入住方**。下方每段程式碼都已在真實閘道上驗證通過。
+本儲存庫收錄遵循[官方 cookbook](https://router.pleum.ai/docs/cookbook) 的整合範例。最近一次對照文件與線上模型目錄查核:2026-12-22。
+
+> ⚠️ API 主機為 `apirouter.pleum.ai`。如果您曾用舊的 `router.pleum.ai/v1` 基礎 URL 設定工具,請加以修改。
 
 ## 快速開始
 
-1. [註冊](https://pleum.ai/signup) → 控制台 → **API Keys** → 簽發金鑰(以 `plm_` 開頭).
+1. [註冊](https://router.pleum.ai/signup) → 控制台 → **API Keys** → 簽發金鑰(以 `plm_` 開頭).
 2. 把工具的 base URL 指向:
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
-export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
-# 部分代理(OpenCode、Crush)讀取的是 PLEUM_API_KEY — 同一把金鑰,兩個都設上。
 export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
+# 部分工具改讀取 OPENAI_BASE_URL — 值相同,兩個都設定。
+export OPENAI_BASE_URL=$OPENAI_API_BASE
+export OPENAI_API_KEY=$PLEUM_API_KEY
 ```
 
 3. 冒煙測試:
 
 ```bash
-curl https://router.pleum.ai/v1/models \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx"
+curl https://apirouter.pleum.ai/v1/chat/completions \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{ "model": "gpt-5.5", "messages": [{ "role": "user", "content": "Hello!" }] }'
 ```
 
-註冊即得 ₩1,000 免費額度,首次儲值再送 ₩5,000 獎勵。
+目前的費用與註冊獎勵請見[價格頁面](https://router.pleum.ai/docs/pricing)。
 
 ## 接入清單
 
 | 分類 | 工具 |
 |---|---|
-| [⚡ 一行指令啟動器](#-pleum-cli--the-fast-path) | `pleum` CLI |
-| [🤖 終端 coding agent](#-terminal--cli-agents) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands |
-| [🖥 IDE / GUI 代理](#-ide--gui-agents) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed |
-| [📦 SDK](#-sdks) | OpenAI SDK (Python/JS), Anthropic SDK |
-| [🎨 多模態 API](#-multimodal--image--audio--video) | 影像, TTS, STT, 影片, 嵌入 |
-| [🔌 其餘全部](#-more-agents) | OpenRouter 風格 ID, LiteLLM 代理, 15+ 個代理 |
+| [⚡ 一鍵啟動器](#cli) | `pleum` CLI |
+| [🤖 終端機程式代理](#terminal) | Claude Code, Codex CLI, Aider, OpenCode, Crush, Goose, OpenHands, Gemini CLI, Antigravity CLI |
+| [🖥 IDE / GUI 代理](#ide) | Cline, Roo Code, Kilo Code, Cursor, Continue.dev, Zed, Claude Desktop, Codex Desktop |
+| [📦 SDK](#sdks) | OpenAI SDK (Python/JS), Anthropic SDK, Google Gen AI SDK |
+| [🎨 多模態 API](#multimodal) | 圖像, TTS, STT, 影片, 向量嵌入 |
+| [🔌 其他一切](#more) | OpenRouter 風格 ID, LiteLLM 代理, 另有 15+ 個代理 |
 
 ---
 
-## ⚡ pleum CLI — 最快路徑
+## <a id="cli"></a>⚡ pleum CLI — 最快路徑
 
-官方 CLI 會把你慣用的代理直接以已接入 PleumRouter 的狀態啟動。設定檔一個都不用動。
+官方 CLI 啟動您慣用的代理時,已預先接好 PleumRouter。
 
 ```bash
 npm install -g pleumrouter        # 或: curl -fsSL https://router.pleum.ai/install | sh
 
-pleum login                       # 瀏覽器登入,自動簽發並儲存金鑰
-pleum launch claude --model claude-sonnet-4-6
-pleum launch codex  --model gpt-4.1
-pleum run gpt-4.1                 # 終端聊天 REPL
+pleum login                       # 瀏覽器登入(SSH/CI:pleum login --device)
+pleum claude                      # 另有:pleum codex · pleum agy · pleum opencode
+pleum launch aider --model gpt-5.5
+pleum run gpt-5.4-mini            # 終端機聊天 REPL
 pleum models                      # 列出全部模型及定價
 ```
 
-支援自動啟動: `claude` · `aider` · `codex` · `goose` · `openhands`(並為 `opencode` · `crush` 提供設定片段)。你原有的工具設定永遠不會被改動。
+支援自動啟動:`claude` · `codex` · `agy` · `opencode` · `aider` · `goose` · `openhands` · `omp` · `hermes` · `qwen` · `copilot` · `gemini` · `pi` · `crush` · `minimax` · `mimo` · `openclaw` · `plandex` · `interpreter`。
+
+`pleum launch` 的設定僅套用於該次執行。唯一的例外是 Antigravity(`agy`):其 `settings.json` 會在執行期間被修改,並於結束時還原。
 
 ---
 
-## 🤖 終端 / CLI 代理
+## <a id="terminal"></a>🤖 終端 / CLI 代理
 
 ### Claude Code (相容 Anthropic)
 
@@ -80,13 +86,14 @@ Claude Code 與 Claude Agent SDK 工具透過相容 Anthropic 的 `/v1/messages`
 
 ```bash
 # ANTHROPIC_BASE_URL 是 ROOT(不含 /v1) — CLI 會自己補上 /v1/messages。
-export ANTHROPIC_BASE_URL=https://router.pleum.ai
-# 官方 CLI 優先讀取 ANTHROPIC_API_KEY — 為保險起見兩個都設上。
-export ANTHROPIC_API_KEY=plm_xxxxxxxxxxxxxxxx
+export ANTHROPIC_BASE_URL=https://apirouter.pleum.ai
 export ANTHROPIC_AUTH_TOKEN=plm_xxxxxxxxxxxxxxxx
+export ANTHROPIC_API_KEY=""       # 必須明確設為空值
 
-claude --model anthropic/gpt-4.1
+claude --model claude-sonnet-5
 ```
+
+如果您先前登入過 Claude Code,請執行一次 `/logout`,重新啟動後用 `/status` 檢查基礎 URL。
 
 > ⚠️ 不要在 `ANTHROPIC_BASE_URL` 裡加 `/v1` — 否則路徑會變成 `/v1/v1/messages` 而失敗。工具呼叫與串流輸出即使路由到 OpenAI 相容模型也能端對端正常運作。
 
@@ -97,14 +104,15 @@ Codex 透過 OpenAI Responses API(`/v1/responses`)接入;Chat Completions 路徑
 ```toml
 # ~/.codex/config.toml
 # model / model_provider 是 document-root 鍵(必須放在 [table] 之上)。
-model = "gpt-4.1"
+model = "gpt-6-sol"
 model_provider = "pleum"
 
 [model_providers.pleum]
 name = "PleumRouter"
-base_url = "https://router.pleum.ai/v1"   # Codex 會補上 /responses → /v1/responses
+base_url = "https://apirouter.pleum.ai/v1"   # Codex 會補上 /responses → /v1/responses
 env_key = "PLEUM_API_KEY"
 wire_api = "responses"                      # Codex 僅支援 Responses API
+supports_websockets = false
 ```
 
 ```bash
@@ -114,10 +122,10 @@ export PLEUM_API_KEY=plm_xxxxxxxxxxxxxxxx && codex
 ### Aider
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
 export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
-aider --model openai/gpt-4.1
+aider --model openai/gpt-5.5
 ```
 
 ### OpenCode
@@ -125,15 +133,17 @@ aider --model openai/gpt-4.1
 ```jsonc
 // opencode.json   (或: /connect → Other)
 {
+  "$schema": "https://opencode.ai/config.json",
+  "model": "pleum/gpt-6-sol",
   "provider": {
     "pleum": {
       "npm": "@ai-sdk/openai-compatible",
       "name": "PleumRouter",
       "options": {
-        "baseURL": "https://router.pleum.ai/v1",
+        "baseURL": "https://apirouter.pleum.ai/v1",
         "apiKey": "{env:PLEUM_API_KEY}"
       },
-      "models": { "gpt-4.1": {} }
+      "models": { "gpt-6-sol": {}, "claude-sonnet-5": {} }
     }
   }
 }
@@ -147,9 +157,9 @@ aider --model openai/gpt-4.1
   "providers": {
     "pleum": {
       "type": "openai-compat",
-      "base_url": "https://router.pleum.ai/v1",
+      "base_url": "https://apirouter.pleum.ai/v1",
       "api_key": "$PLEUM_API_KEY",
-      "models": [{ "id": "gpt-4.1", "name": "gpt-4.1" }]
+      "models": [{ "id": "gpt-5.5", "name": "gpt-5.5" }]
     }
   }
 }
@@ -158,20 +168,36 @@ aider --model openai/gpt-4.1
 ### Goose · OpenHands
 
 ```bash
-export OPENAI_API_BASE=https://router.pleum.ai/v1
+export OPENAI_API_BASE=https://apirouter.pleum.ai/v1
 export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
+# 僅 Goose
+export GOOSE_PROVIDER=openai
+export OPENAI_HOST=https://apirouter.pleum.ai
+export OPENAI_BASE_PATH=v1/chat/completions
+
 # Goose / OpenHands: 在模型 id 前加 openai/
-#   model = openai/gpt-4.1
+#   model = openai/gpt-5.5
 ```
 
-### Gemini CLI
+### Gemini CLI · Antigravity CLI
 
-上游 Gemini CLI 對外部 OpenAI 相容端點的支援較弱;你可能需要一個 OpenAI 相容的封裝或 fork。
+兩者都使用 Google 原生的 `/v1beta` 格式,因此基礎 URL 是不含 `/v1beta` 的根位址。
+
+```bash
+export GOOGLE_GEMINI_BASE_URL=https://apirouter.pleum.ai
+export GEMINI_API_KEY=plm_xxxxxxxxxxxxxxxx
+export GOOGLE_API_KEY=$GEMINI_API_KEY
+
+gemini --model google/gemini-3.8-flash
+agy --model gemini-3.8-flash
+```
+
+> ⚠️ 除非 `~/.gemini/antigravity-cli/settings.json` 包含 `"modelProvider": "gemini"`,否則 Antigravity 會忽略金鑰。`pleum agy` 會替您處理好。
 
 ---
 
-## 🖥 IDE / GUI 代理
+## <a id="ide"></a>🖥 IDE / GUI 代理
 
 ### Cline · Roo Code · Kilo Code · Cursor
 
@@ -179,12 +205,12 @@ export OPENAI_API_KEY=plm_xxxxxxxxxxxxxxxx
 
 ```text
 API Provider   →  OpenAI Compatible
-Base URL       →  https://router.pleum.ai/v1
+Base URL       →  https://apirouter.pleum.ai/v1
 API Key        →  plm_xxxxxxxxxxxxxxxx
-Model ID       →  gpt-4.1
+Model ID       →  gpt-5.5
 ```
 
-> ⚠️ 務必使用 **OpenAI Compatible 欄位** — 那個專用的 OpenRouter 項目被硬編碼到 openrouter.ai,會失敗。**Cursor** 的 base URL 必須含 `/v1`,且金鑰欄位不能為空。**Kilo Code** 存在已知問題(#681):自訂 base URL 不會傳給模型列表請求,請手動填寫模型 ID。
+> ⚠️ 務必使用 **OpenAI Compatible 欄位** — 專用的 OpenRouter 項目寫死指向 openrouter.ai,會呼叫失敗。**Cursor** 要求基礎 URL 含 `/v1`,且金鑰欄位不可空白。**Kilo Code**:如果模型清單一直是空的,請手動輸入模型 ID。
 
 ### Continue.dev
 
@@ -193,7 +219,7 @@ Model ID       →  gpt-4.1
 models:
   - name: PleumRouter
     provider: openai
-    apiBase: https://router.pleum.ai/v1
+    apiBase: https://apirouter.pleum.ai/v1
     apiKey: plm_xxxxxxxxxxxxxxxx
     model: AUTODETECT
 ```
@@ -208,9 +234,9 @@ models:
   "language_models": {
     "openai_compatible": {
       "PleumRouter": {
-        "api_url": "https://router.pleum.ai/v1",
+        "api_url": "https://apirouter.pleum.ai/v1",
         "available_models": [
-          { "name": "gpt-4.1", "max_tokens": 128000 }
+          { "name": "gpt-5.5", "max_tokens": 1050000 }
         ]
       }
     }
@@ -220,9 +246,25 @@ models:
 
 欄位名稱可能隨 Zed 版本不同而變化 — 請查閱 Zed 文件。
 
+### Claude Desktop · Codex Desktop
+
+**Codex Desktop**:執行 `pleum wire codex`。它會將專用金鑰與 PleumRouter 供應商寫入 `~/.codex/config.toml`,之後 Codex 的用量會從您的 PleumRouter 點數扣款,直到您執行 `pleum unwire codex`。
+
+**Claude Desktop**:開啟 Developer Mode(Help → Troubleshooting → Enable Developer Mode),開啟 Developer → Configure Third-Party Inference,然後輸入:
+
+```text
+Connection            Gateway
+Gateway base URL      https://apirouter.pleum.ai
+Credential kind       Static API key
+Gateway API key       plm_xxxxxxxxxxxxxxxx
+Gateway auth scheme   bearer
+```
+
+完整指南:[Codex Desktop](https://router.pleum.ai/docs/cookbook/codex-desktop) · [Claude Desktop](https://router.pleum.ai/docs/cookbook/claude-desktop)
+
 ---
 
-## 📦 SDK
+## <a id="sdks"></a>📦 SDK
 
 ### OpenAI SDK (Python)
 
@@ -230,12 +272,12 @@ models:
 from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://router.pleum.ai/v1",
+    base_url="https://apirouter.pleum.ai/v1",
     api_key="plm_xxxxxxxxxxxxxxxx",
 )
 
 resp = client.chat.completions.create(
-    model="gpt-4.1",
+    model="gpt-5.5",
     messages=[{"role": "user", "content": "Hello!"}],
 )
 print(resp.choices[0].message.content)
@@ -247,12 +289,12 @@ print(resp.choices[0].message.content)
 import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://router.pleum.ai/v1",
+  baseURL: "https://apirouter.pleum.ai/v1",
   apiKey: "plm_xxxxxxxxxxxxxxxx",
 });
 
 const resp = await client.chat.completions.create({
-  model: "gpt-4.1",
+  model: "gpt-5.5",
   messages: [{ role: "user", content: "Hello!" }],
 });
 console.log(resp.choices[0].message.content);
@@ -264,47 +306,63 @@ console.log(resp.choices[0].message.content);
 import anthropic
 
 client = anthropic.Anthropic(
-    base_url="https://router.pleum.ai",   # root,不含 /v1 — SDK 會補上 /v1/messages
+    base_url="https://apirouter.pleum.ai",   # 根位址,不含 /v1 — SDK 會附加 /v1/messages
     api_key="plm_xxxxxxxxxxxxxxxx",
 )
 
 msg = client.messages.create(
-    model="gpt-4.1",                      # PleumRouter 的任意模型皆可
+    model="claude-sonnet-5",
     max_tokens=1024,
     messages=[{"role": "user", "content": "Hello!"}],
 )
 print(msg.content)
 ```
 
+### Google Gen AI SDK
+
+```python
+from google import genai
+
+client = genai.Client(
+    api_key="plm_xxxxxxxxxxxxxxxx",
+    http_options=genai.types.HttpOptions(
+        base_url="https://apirouter.pleum.ai", api_version="v1beta"
+    ),
+)
+
+resp = client.models.generate_content(model="gemini-3.8-flash", contents="Hello!")
+print(resp.text)
+```
+
 ---
 
-## 🎨 多模態 — 影像 · 語音 · 影片
+## <a id="multimodal"></a>🎨 多模態 — 影像 · 語音 · 影片
 
-所有模態都是同一把金鑰下的 OpenAI 相容 HTTP 端點。請在 [`GET /v1/models`](https://pleum.ai/models) 中挑選支援該模態的模型。
+這些端點使用同一組金鑰。有 OpenAI 對應介面者,路徑與其一致,但可接受的參數依模型而定 — 請參閱 [API 參考](https://router.pleum.ai/docs/api)。要尋找各模態的其他模型,請使用 [`GET /v1/models`](https://router.pleum.ai/models)。
 
 ```bash
 # 影像生成
-curl https://router.pleum.ai/v1/images/generations \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/images/generations \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "prompt": "a red bicycle", "n": 1, "size": "1024x1024" }'
+  -d '{ "model": "seedream-5-0-260128", "prompt": "a red bicycle", "response_format": "url" }'
 
 # 文字轉語音(回傳音訊位元組;費用見 X-Cost-Krw 回應標頭)
-curl https://router.pleum.ai/v1/audio/speech \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/audio/speech \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "input": "Hello there", "voice": "alloy" }' --output speech.mp3
+  -d '{ "model": "gemini-3.8-flash-tts", "input": "Hello there", "voice": "Kore", "response_format": "wav" }' --output speech.wav
 
 # 語音轉文字(multipart 上傳)
-curl https://router.pleum.ai/v1/audio/transcriptions \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
-  -F model=MODEL_ID -F file=@audio.mp3
+curl https://apirouter.pleum.ai/v1/audio/transcriptions \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
+  -F model=whisper-1 -F "file=@audio.mp3;type=audio/mpeg"
 
 # 影片生成為非同步:POST 回傳 job_id,接著用 GET /v1/jobs/{job_id} 輪詢
-curl https://router.pleum.ai/v1/video/generations \
-  -H "Authorization: Bearer plm_xxxxxxxxxxxxxxxx" \
+curl https://apirouter.pleum.ai/v1/video/generations \
+  -H "Authorization: Bearer $PLEUM_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{ "model": "MODEL_ID", "prompt": "a drone shot over a forest" }'
+  -d '{ "model": "dreamina-seedance-2-0-260128", "prompt": "a drone shot over a forest", "duration_seconds": 8, "resolution": "720p" }'
 ```
 
 ### API 一覽
@@ -314,16 +372,19 @@ curl https://router.pleum.ai/v1/video/generations \
 | `POST /v1/chat/completions` | OpenAI Chat Completions (串流, 工具, 視覺) |
 | `POST /v1/messages` | Anthropic Messages (Claude Code, Agent SDK) |
 | `POST /v1/responses` | OpenAI Responses (Codex CLI) |
+| `POST /v1beta/models/{model}:generateContent` | Google Gemini (Gemini CLI, Antigravity CLI) |
 | `POST /v1/embeddings` | OpenAI Embeddings |
-| `POST /v1/images/generations` | 影像生成 |
+| `POST /v1/images/generations` · `POST /v1/images/edits` | 圖像生成 · 編輯 |
 | `POST /v1/audio/speech` · `POST /v1/audio/transcriptions` | TTS · STT |
+| `POST /v1/audio/generations` → `GET /v1/jobs/{id}` | 非同步音樂 |
 | `POST /v1/video/generations` → `GET /v1/jobs/{id}` | 非同步影片 |
+| `POST /v1/3d/generations` → `GET /v1/jobs/{id}` | 非同步 3D |
 | `GET /v1/models` | 模型目錄(公開) |
 | `GET /v1/credits` | 餘額 |
 
 ---
 
-## 🔌 更多代理
+## <a id="more"></a>🔌 更多代理
 
 這裡沒列出的大部分代理都是同樣的接法 — 設好 OpenAI 相容 base URL 即可:
 
@@ -331,17 +392,17 @@ curl https://router.pleum.ai/v1/video/generations \
 
 經 Anthropic 相容的 `/v1/messages`: **claude-code-router** 也可以用 `ANTHROPIC_BASE_URL` 接入。
 
-**模型 ID**: 在 `GET /v1/models` 或[模型頁面](https://pleum.ai/models)查看。Cline、Continue、OpenCode 等會自動拉取列表。OpenRouter 格式的 ID(`openai/gpt-4.1`)會被自動轉換。
+**模型 ID**:可透過 `GET /v1/models` 或[模型頁面](https://router.pleum.ai/models)查詢。Continue 會自動取得清單;OpenCode 等部分工具需要在其設定檔中寫入模型。OpenRouter 格式的 ID(`openai/gpt-5.5`)會自動轉換。
 
 **LiteLLM 代理** (Aider、OpenHands、Open Interpreter、SWE-agent、gptme 基於 LiteLLM,可直接接入 — 但若你仍保留 LiteLLM 代理):
 
 ```yaml
 # litellm config.yaml
 model_list:
-  - model_name: pleum-gpt-4.1
+  - model_name: pleum-gpt-5.5
     litellm_params:
-      model: openai/gpt-4.1                          # openai/ 前綴 → OpenAI 相容路由
-      api_base: https://router.pleum.ai/v1           # 請勿追加 /chat/completions
+      model: openai/gpt-5.5                          # openai/ 前綴 → OpenAI 相容路由
+      api_base: https://apirouter.pleum.ai/v1        # 請勿附加 /chat/completions
       api_key: os.environ/PLEUM_API_KEY
 ```
 
